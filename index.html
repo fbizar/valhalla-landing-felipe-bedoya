@@ -19,213 +19,291 @@
 
 <body>
   <!-- Encabezado -->
-  <header id="home" class="site-header">
-    <a href="#home" class="logo">Valhalla</a>
+  <header id="home" class="site-header navbar navbar-expand">
+    <div class="container flex-column flex-md-row gap-3">
+      <a class="navbar-brand" href="#home">Valhalla</a>
 
-    <nav aria-label="Navegación principal">
-      <li><a href="#home">Inicio</a></li>
-      <li><a href="#about">Nosotros</a></li>
-      <li><a href="#services">Servicios</a></li>
-      <li><a href="#faq">Preguntas</a></li>
-      <li><a href="#testimonials">Testimonios</a></li>
-    </nav>
+      <nav aria-label="Navegación principal">
+        <ul class="navbar-nav flex-wrap justify-content-center">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="#home">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">Preguntas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonios</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
   <main>
     <!-- Hero -->
-    <section class="hero" aria-labelledby="hero-titulo">
-      <h1 id="hero-titulo">
-        <span>Soluciones inteligentes para hacer crecer</span>
-        <span>tu negocio en línea</span>
-      </h1>
+    <section class="hero d-flex align-items-center" aria-labelledby="hero-titulo">
+      <div class="container text-center">
+        <h1 id="hero-titulo" class="hero-titulo display-3 fw-bold">
+          <span class="acento">Soluciones inteligentes para hacer crecer</span>
+          <span class="d-block">tu negocio en línea</span>
+        </h1>
 
-      <p>
-        Auditamos tu código, detectamos riesgos antes de que lleguen a
-        producción y te ayudamos a lanzar software confiable.
-      </p>
-      <form action="#" method="post" class="hero-form">
-        <label for="correo" class="visually-hidden">Correo electrónico</label>
-        <input type="email" id="correo" name="correo" placeholder="Tu correo electrónico" autocomplete="email" required>
-        <button type="submit">Suscribirme</button>
-      </form>
-    </section>
-    <!-- Nosotros -->
-    <section id="about" class="about" aria-labelledby="about-titulo">
-      <div class="about-contenido">
-        <p class="etiqueta">Nosotros</p>
-        <h2 id="about-titulo">El mejor lugar para auditar tu software</h2>
-        <p> Combinamos revisiones humanas y herramientas automáticas para encontrar errores, vulnerabilidades y deuda
-          técnica. Te entregamos un reporte claro, con prioridades y pasos concretos para corregir. </p> <a
-          href="#services" class="enlace-mas">Conoce más <span aria-hidden="true">→</span></a>
-      </div>
-      <figure class="about-imagen"> <img src="assets/img/person-programming.jpeg"
-          alt="Persona programando frente a un computador" width="600" height="400" loading="lazy"> </figure>
-    </section>
-    <!-- Servicios -->
-    <section id="services" class="services" aria-labelledby="services-titulo">
-      <article>
-        <p class="etiqueta">Cómo funciona</p>
-        <h2 id="services-titulo">Acompañamos a equipos en toda Latinoamérica</h2>
-        <p>
-          Startups, agencias y áreas de TI confían en nosotros para mantener su
-          software sano mientras crecen.
+        <p class="hero-texto text-body-secondary mx-auto mt-4">
+          Auditamos tu código, detectamos riesgos antes de que lleguen a
+          producción y te ayudamos a lanzar software confiable.
         </p>
-      </article>
-      <div>
-        <ul class="services-lista">
-          <li>
-            <h3>Publicación</h3>
-            <p>Planea, revisa y publica cada versión con controles de calidad automáticos.</p>
-          </li>
-          <li>
-            <h3>Analítica</h3>
-            <p>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
-          </li>
-          <li>
-            <h3>Acompañamiento</h3>
-            <p>Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-    <!-- Faq -->
-    <section id="faq" class="faq" aria-labelledby="faq-titulo">
-      <div class="faq-lista">
-        <details>
-          <summary>¿Cómo me registro en el servicio?</summary>
-          <p>Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
-        </details>
-
-        <details>
-          <summary>¿Qué debo preparar antes de empezar?</summary>
-          <p>Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
-        </details>
-
-        <details>
-          <summary>¿Mi empresa necesita un equipo técnico propio?</summary>
-          <p>No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.</p>
-        </details>
-      </div>
-
-      <div class="boletin">
-        <h2 id="faq-titulo">¿Cómo podemos ayudarte?</h2>
-        <p>
-          Suscríbete a nuestro boletín y recibe novedades sobre seguridad y
-          buenas prácticas.
-        </p>
-
-        <form action="#" method="post" class="boletin-form">
-          <label for="correo-boletin" class="visually-hidden">Correo electrónico</label>
-          <input type="email" id="correo-boletin" name="correo" placeholder="Tu correo electrónico" autocomplete="email"
-            required>
-          <button type="submit">Suscribirme</button>
+        <form action="#" method="post" class="form-capsula d-flex mx-auto mt-5">
+          <label for="correo" class="visually-hidden">Correo electrónico</label>
+          <input type="email" id="correo" name="correo" class="form-control" placeholder="Tu correo electrónico"
+            autocomplete="email" required>
+          <button type="submit" class="btn btn-accent">Suscribirme</button>
         </form>
       </div>
     </section>
+    <!-- Nosotros -->
+    <section id="about" class="about seccion" aria-labelledby="about-titulo">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <article class="col-lg-6">
+            <p class="etiqueta badge rounded-pill mb-3">Nosotros</p>
+            <h2 id="about-titulo" class="display-6 fw-bold mb-3">El mejor lugar para auditar tu software</h2>
+            <p class="texto-seccion text-body-secondary mb-4"> Combinamos revisiones humanas y herramientas automáticas
+              para encontrar errores, vulnerabilidades y deuda
+              técnica. Te entregamos un reporte claro, con prioridades y pasos concretos para corregir. </p> <a
+              href="#services" class="btn btn-accent d-inline-flex align-items-center gap-3 px-4">Conoce más <span
+                aria-hidden="true">→</span></a>
+          </article>
+          <div class="col-lg-6">
+            <figure class="about-imagen m-0">
+              <img class="img-fluid" src="assets/img/person-programming.jpeg"
+                alt="Persona programando frente a un computador" width="640" height="600" loading="lazy">
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Servicios -->
+    <section id="services" class="services seccion" aria-labelledby="services-titulo">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          <article class="col-lg-6">
+            <p class="etiqueta badge rounded-pill mb-3">Cómo funciona</p>
+            <h2 id="services-titulo" class="display-6 fw-bold mb-4">Acompañamos a equipos en toda Latinoamérica</h2>
+            <p class="texto-seccion text-body-secondary">
+              Startups, agencias y áreas de TI confían en nosotros para mantener su
+              software sano mientras crecen.
+            </p>
+          </article>
+
+          <div class="col-lg-6">
+            <ul class="services-lista list-group list-group-flush gap-4">
+              <li class="list-group-item d-flex gap-3 border-0">
+                <span class="servicio-icono">
+                  <img src="assets/icons/activity.svg" alt="" width="20" height="20">
+                </span>
+                <div>
+                  <h3 class="h5 fw-semibold mb-2">Publicación</h3>
+                  <p class="servicio-texto text-body-secondary mb-0">
+                    Planea, revisa y publica cada versión con controles de calidad automáticos.
+                  </p>
+                </div>
+              </li>
+
+              <li class="list-group-item d-flex gap-3 border-0">
+                <span class="servicio-icono">
+                  <img src="assets/icons/chart-pie.svg" alt="" width="20" height="20">
+                </span>
+                <div>
+                  <h3 class="h5 fw-semibold mb-2">Analítica</h3>
+                  <p class="servicio-texto text-body-secondary mb-0">
+                    Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.
+                  </p>
+                </div>
+              </li>
+
+              <li class="list-group-item d-flex gap-3 border-0">
+                <span class="servicio-icono">
+                  <img src="assets/icons/command.svg" alt="" width="20" height="20">
+                </span>
+                <div>
+                  <h3 class="h5 fw-semibold mb-2">Acompañamiento</h3>
+                  <p class="servicio-texto text-body-secondary mb-0">
+                    Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Faq -->
+    <section id="faq" class="faq seccion" aria-labelledby="faq-titulo">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+
+          <div class="col-lg-6">
+            <article class="faq-lista border-top" role="group" aria-label="Preguntas frecuentes">
+              <details class="border-bottom">
+                <summary class="d-flex justify-content-between align-items-center gap-3 py-4">¿Cómo me registro en el
+                  servicio?</summary>
+                <p class="texto-seccion text-body-secondary pb-4 mb-0">Déjanos tu correo y un asesor te contactará en
+                  menos de 24 horas.</p>
+              </details>
+
+              <details class="border-bottom">
+                <summary class="d-flex justify-content-between align-items-center gap-3 py-4">¿Qué debo preparar antes
+                  de empezar?</summary>
+                <p class="texto-seccion text-body-secondary pb-4 mb-0">Acceso de lectura a tu repositorio y una breve
+                  descripción de tu producto.</p>
+              </details>
+
+              <details class="border-bottom">
+                <summary class="d-flex justify-content-between align-items-center gap-3 py-4">¿Mi empresa necesita un
+                  equipo técnico propio?</summary>
+                <p class="texto-seccion text-body-secondary pb-4 mb-0">No. Nuestro reporte está pensado para que
+                  cualquier persona del negocio entienda las prioridades.</p>
+              </details>
+            </article>
+          </div>
+
+          <div class="col-lg-6">
+            <h2 id="faq-titulo" class="display-6 fw-bold mb-3">¿Cómo podemos ayudarte?</h2>
+            <p class="texto-seccion text-body-secondary mb-4">
+              Suscríbete a nuestro boletín y recibe novedades sobre seguridad y
+              buenas prácticas.
+            </p>
+
+            <form action="#" method="post" class="form-capsula d-flex">
+              <label for="correo-boletin" class="visually-hidden">Correo electrónico</label>
+              <input type="email" id="correo-boletin" class="form-control" name="correo"
+                placeholder="Tu correo electrónico" autocomplete="email" required>
+              <button type="submit" class="btn btn-accent">Suscribirme</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
     <!-- Testimonios -->
-    <section id="testimonials" class="testimonios py-5" data-bs-theme="dark" aria-labelledby="testimonials-titulo">
-  <div class="container">
+    <section id="testimonials" class="testimonials seccion" aria-labelledby="testimonials-titulo">
+      <div class="container">
 
-    <!-- Estado: qué testimonio está activo -->
-    <input type="radio" name="testimonio" id="t1" class="visually-hidden" checked>
-    <input type="radio" name="testimonio" id="t2" class="visually-hidden">
-    <input type="radio" name="testimonio" id="t3" class="visually-hidden">
+        <!-- Estado: qué testimonio está activo -->
+        <input type="radio" class="btn-check" name="testimonio" id="t1" autocomplete="off"
+          aria-label="Mostrar testimonio 1" checked>
+        <input type="radio" class="btn-check" name="testimonio" id="t2" autocomplete="off"
+          aria-label="Mostrar testimonio 2">
+        <input type="radio" class="btn-check" name="testimonio" id="t3" autocomplete="off"
+          aria-label="Mostrar testimonio 3">
 
-    <!-- Encabezado + botones -->
-    <div class="encabezado d-flex justify-content-between align-items-end mb-4">
-      <div>
-        <p class="etiqueta badge rounded-pill fw-normal mb-3">Testimonios</p>
-        <h2 id="testimonials-titulo" class="mb-0">Lo que dicen nuestros clientes</h2>
-      </div>
+        <!-- Encabezado + botones -->
+        <div class="encabezado d-flex justify-content-between align-items-end gap-3 mb-4">
+          <div>
+            <p class="etiqueta badge rounded-pill mb-3">Testimonios</p>
+            <h2 id="testimonials-titulo" class="display-6 fw-bold mb-0">Lo que dicen nuestros clientes</h2>
+          </div>
 
-      <div class="controles">
-        <!-- Cuando está activo el 1º -->
-        <div class="controles-1 gap-2">
-          <span class="btn-flecha is-disabled" aria-hidden="true">←</span>
-          <label for="t2" class="btn-flecha is-active">
-            <span aria-hidden="true">→</span><span class="visually-hidden">Testimonio siguiente</span>
-          </label>
+          <div class="controles">
+            <!-- Activo el 1º -->
+            <div class="controles-1 gap-2">
+              <button type="button" class="btn btn-flecha" disabled aria-label="Testimonio anterior">
+                <span class="icono icono-flecha-izq" aria-hidden="true"></span>
+              </button>
+              <label for="t2" class="btn btn-accent btn-flecha">
+                <span class="icono icono-flecha-der" aria-hidden="true"></span><span class="visually-hidden">Testimonio
+                  siguiente</span>
+              </label>
+            </div>
+
+            <!-- Activo el 2º -->
+            <div class="controles-2 gap-2">
+              <label for="t1" class="btn btn-accent btn-flecha">
+                <span class="icono icono-flecha-izq" aria-hidden="true"></span><span class="visually-hidden">Testimonio
+                  anterior</span>
+              </label>
+              <label for="t3" class="btn btn-accent btn-flecha">
+                <span class="icono icono-flecha-der" aria-hidden="true"></span><span class="visually-hidden">Testimonio
+                  siguiente</span>
+              </label>
+            </div>
+
+            <!-- Activo el 3º -->
+            <div class="controles-3 gap-2">
+              <label for="t2" class="btn btn-accent btn-flecha">
+                <span class="icono icono-flecha-izq" aria-hidden="true"></span><span class="visually-hidden">Testimonio
+                  anterior</span>
+              </label>
+              <button type="button" class="btn btn-flecha" disabled aria-label="Testimonio siguiente">
+                <span class="icono icono-flecha-der" aria-hidden="true"></span>
+              </button>
+            </div>
+          </div>
         </div>
 
-        <!-- Cuando está activo el 2º -->
-        <div class="controles-2 gap-2">
-          <label for="t1" class="btn-flecha is-active">
-            <span aria-hidden="true">←</span><span class="visually-hidden">Testimonio anterior</span>
-          </label>
-          <label for="t3" class="btn-flecha is-active">
-            <span aria-hidden="true">→</span><span class="visually-hidden">Testimonio siguiente</span>
-          </label>
+        <!-- Carrusel -->
+        <div class="carrusel overflow-hidden">
+          <div class="pista d-flex gap-3">
+
+            <figure class="tarjeta p-4 m-0">
+              <figcaption class="d-flex align-items-center gap-3 mb-3">
+                <img src="assets/img/amelia.jpeg" alt="Foto de Amelia Ortiz" width="64" height="64"
+                  class="rounded-circle object-fit-cover">
+                <div>
+                  <cite class="d-block fs-5 fst-normal">Amelia Ortiz</cite>
+                  <span class="small">Gerente general</span>
+                </div>
+              </figcaption>
+              <blockquote class="small mb-0">
+                <p class="mb-0">Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue
+                  clarísimo.</p>
+              </blockquote>
+            </figure>
+
+            <figure class="tarjeta p-4 m-0">
+              <figcaption class="d-flex align-items-center gap-3 mb-3">
+                <img src="assets/img/jacobo.jpeg" alt="Foto de Jacobo Restrepo" width="64" height="64"
+                  class="rounded-circle object-fit-cover">
+                <div>
+                  <cite class="d-block fs-5 fst-normal">Jacobo Restrepo</cite>
+                  <span class="small">CTO</span>
+                </div>
+              </figcaption>
+              <blockquote class="small mb-0">
+                <p class="mb-0">Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada
+                  trimestre.</p>
+              </blockquote>
+            </figure>
+
+            <figure class="tarjeta p-4 m-0">
+              <figcaption class="d-flex align-items-center gap-3 mb-3">
+                <img src="assets/img/mariana.jpeg" alt="Foto de Mariana Quintero" width="64" height="64"
+                  class="rounded-circle object-fit-cover">
+                <div>
+                  <cite class="d-block fs-5 fst-normal">Mariana Quintero</cite>
+                  <span class="small">Líder de producto</span>
+                </div>
+              </figcaption>
+              <blockquote class="small mb-0">
+                <p class="mb-0">Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras
+                  desde el día uno.</p>
+              </blockquote>
+            </figure>
+
+          </div>
         </div>
 
-        <!-- Cuando está activo el 3º -->
-        <div class="controles-3 gap-2">
-          <label for="t2" class="btn-flecha is-active">
-            <span aria-hidden="true">←</span><span class="visually-hidden">Testimonio anterior</span>
-          </label>
-          <span class="btn-flecha is-disabled" aria-hidden="true">→</span>
-        </div>
       </div>
-    </div>
-
-    <!-- Carrusel -->
-    <div class="carrusel overflow-hidden">
-      <div class="pista d-flex gap-3">
-
-        <figure class="tarjeta rounded-4 p-4 m-0">
-          <figcaption class="d-flex align-items-center gap-3 mb-3">
-            <img src="assets/img/amelia.jpeg" alt="Foto de Amelia Ortiz" width="64" height="64" class="rounded-circle object-fit-cover">
-            <div>
-              <cite class="d-block fs-5 fst-normal">Amelia Ortiz</cite>
-              <span class="small">Gerente general</span>
-            </div>
-          </figcaption>
-          <blockquote class="small mb-0">
-            <p class="mb-0">Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo.</p>
-          </blockquote>
-        </figure>
-
-        <figure class="tarjeta rounded-4 p-4 m-0">
-          <figcaption class="d-flex align-items-center gap-3 mb-3">
-            <img src="assets/img/jacobo.jpeg" alt="Foto de Jacobo Restrepo" width="64" height="64" class="rounded-circle object-fit-cover">
-            <div>
-              <cite class="d-block fs-5 fst-normal">Jacobo Restrepo</cite>
-              <span class="small">CTO</span>
-            </div>
-          </figcaption>
-          <blockquote class="small mb-0">
-            <p class="mb-0">Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre.</p>
-          </blockquote>
-        </figure>
-
-        <figure class="tarjeta rounded-4 p-4 m-0">
-          <figcaption class="d-flex align-items-center gap-3 mb-3">
-            <img src="assets/img/mariana.jpeg" alt="Foto de Mariana Quintero" width="64" height="64" class="rounded-circle object-fit-cover">
-            <div>
-              <cite class="d-block fs-5 fst-normal">Mariana Quintero</cite>
-              <span class="small">Líder de producto</span>
-            </div>
-          </figcaption>
-          <blockquote class="small mb-0">
-            <p class="mb-0">Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno.</p>
-          </blockquote>
-        </figure>
-
-      </div>
-    </div>
-
-  </div>
-</section>
+    </section>
     <!-- Pie de página -->
-    <footer class="site-footer">
-      <p>&copy; 2026 Valhalla. Todos los derechos reservados.</p>
+    <footer class="footer site-footer">
+      <div class="container d-flex flex-column flex-md-row justify-content-md-between align-items-center gap-3 py-4">
+        <p class="mb-0">&copy; 2026 Valhalla. Todos los derechos reservados.</p>
 
-      <nav aria-label="Enlaces del pie de página">
-        <ul>
-          <li><a href="#about">Nosotros</a></li>
-          <li><a href="#services">Servicios</a></li>
-          <li><a href="#testimonials">Testimonios</a></li>
-          <li><a href="#home">Volver arriba <span aria-hidden="true">↑</span></a></li>
-        </ul>
-      </nav>
+        <nav aria-label="Enlaces del pie de página">
+          <ul class="nav justify-content-center justify-content-md-end gap-3 gap-md-5">
+            <li class="nav-item"><a class="nav-link" href="#about">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="#services">Servicios</a></li>
+            <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonios</a></li>
+            <li class="nav-item"><a class="nav-link" href="#home">Volver arriba <span aria-hidden="true">↑</span></a>
+            </li>
+          </ul>
+        </nav>
+      </div>
     </footer>
   </main>
 </body>

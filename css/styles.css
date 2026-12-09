@@ -18,8 +18,436 @@
 
   --font: 'Inter', 'Segoe UI', Arial, sans-serif;
 
+   /* Escala de espaciado */
+  --space-xs: 0.25rem;
+  /*  4px */
+  --space-sm: 0.5rem;
+  /*  8px */
+  --space-md: 1rem;
+  /* 16px */
+  --space-lg: 1.5rem;
+  /* 24px */
+  --space-xl: 2rem;
+  /* 32px */
+  --space-2xl: 3rem;
+  /* 48px */
+
   /* Botones, inputs, etiquetas */
   --radius-capsule: 999px;
   /* Tarjetas e imagen de "Nosotros" */
   --radius-card: 24px;
+}
+/* Variables de bootstrap */
+:root,
+[data-bs-theme="dark"] {
+  --bs-body-bg: var(--color-bg);
+  --bs-body-color: var(--color-text);
+  --bs-body-font-family: var(--font);
+  --bs-secondary-color: var(--color-muted);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  margin-bottom: var(--space-sm);
+}
+
+
+
+/* ---------- Body ---------- */
+body {
+  font-family: var(--font);
+  font-weight: 400;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Header ---------- */
+.site-header.navbar {
+  position: absolute;
+  inset: 0 0 auto 0;   /* top, right, bottom, left */
+  z-index: 10;
+  background: transparent;
+
+  --bs-navbar-padding-y: 1.5rem;
+  --bs-navbar-brand-font-size: 1.75rem;
+  --bs-navbar-brand-color: var(--color-accent);
+  --bs-navbar-brand-hover-color: var(--color-accent);
+  --bs-navbar-color: var(--color-text);
+  --bs-navbar-hover-color: var(--color-accent);
+  --bs-navbar-active-color: var(--color-accent);
+  --bs-navbar-nav-link-padding-x: 0.75rem;
+  --bs-nav-link-font-size: 0.875rem;
+}
+
+.site-header .navbar-brand {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.site-header a:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+  box-shadow: none;
+  border-radius: 4px;
+}
+
+/* ------------ Hero ------------- */
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: min(100svh, 52rem);
+  padding: 7rem 0 4rem; /* Espaciado superior para el header */
+}
+
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Líneas diagonales que se desvanecen desde la esquina superior izquierda */
+.hero::before {
+  background: repeating-linear-gradient(
+    63deg,
+    transparent 0 56px,
+    rgba(214, 249, 138, 0.1) 56px 57px
+  );
+  -webkit-mask-image: radial-gradient(ellipse 55% 75% at 0% 0%, #000, transparent);
+  mask-image: radial-gradient(ellipse 55% 75% at 0% 0%, #000, transparent);
+}
+
+/* Resplandor verde */
+.hero::after {
+  background: radial-gradient(60rem 40rem at 12% 0%, rgba(214, 249, 138, 0.14), transparent 70%);
+}
+
+.hero-titulo .acento {
+  display: inline-block;
+  color: var(--color-accent);
+  background: linear-gradient(90deg, var(--color-accent), #f1fdd0);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-texto {
+  max-width: 40rem;
+  font-size: 0.9375rem;
+  line-height: 1.9;
+}
+
+
+/* ---------- Nosotros ---------- */
+.about {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding-block: clamp(4rem, 8vw, 7rem);
+}
+
+/* Resplandor verde*/
+.about::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(40rem 24rem at 100% 100%, rgba(214, 249, 138, 0.1), transparent 70%);
+}
+
+.about-imagen img {
+  width: 100%;
+  aspect-ratio: 16 / 15;
+  object-fit: cover;
+  border-radius: var(--radius-card);
+}
+/* ------ Servicios -------- */
+
+.servicio-icono {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--color-accent);
+}
+
+.servicio-texto {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.servicios-lista {
+  --bs-list-group-bg: transparent;
+  --bs-list-group-border-width: 0;
+  --bs-list-group-item-padding-x: 0;
+  --bs-list-group-item-padding-y: 0;
+}
+
+/* ------- Faq ---------- */
+.faq {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+/* Resplandor verde abajo a la izquierda */
+.faq::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(36rem 20rem at 0% 100%, rgba(214, 249, 138, 0.08), transparent 70%);
+}
+
+.faq-lista {
+  --bs-border-color: rgba(255, 255, 255, 0.1);
+}
+
+.faq-lista summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq-lista summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Icono +/- de details */
+.faq-lista summary::after {
+  content: "";
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 50%;
+  background:
+    linear-gradient(var(--color-on-accent), var(--color-on-accent)) center / 0.625rem 2px no-repeat,
+    linear-gradient(var(--color-on-accent), var(--color-on-accent)) center / 2px 0.625rem no-repeat,
+    var(--color-accent);
+}
+
+.faq-lista details[open] summary::after {
+  background-size: 0.625rem 2px, 2px 0;
+}
+
+.faq-lista summary:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+  border-radius: 0.25rem;
+}
+/* ------ Testimonios -------*/
+/* ---------- Testimonios ---------- */
+.testimonials {
+  overflow-x: clip; /* evita scroll horizontal por el carrusel a sangre */
+}
+
+/* Botones circulares */
+.btn-flecha {
+  --bs-btn-border-radius: var(--radius-capsule);
+  --bs-btn-disabled-bg: var(--color-surface);
+  --bs-btn-disabled-border-color: var(--color-surface);
+  --bs-btn-disabled-color: var(--color-muted);
+  --bs-btn-disabled-opacity: 1;
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  padding: 0;
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+/* Solo se muestra el par de botones del estado actual */
+.controles > div {
+  display: none;
+}
+#t1:checked ~ .encabezado .controles-1,
+#t2:checked ~ .encabezado .controles-2,
+#t3:checked ~ .encabezado .controles-3 {
+  display: flex;
+}
+
+/* Carrusel a sangre hacia la derecha, hasta el borde de la pantalla */
+.carrusel {
+  margin-right: calc(50% - 50vw);
+}
+
+.pista {
+  --ancho: 85%;
+  transition: transform 0.4s ease;
+}
+@media (min-width: 768px) {
+  .pista { --ancho: 40%; }
+}
+
+/* Desplazamiento: ancho de tarjeta + gap (gap-3 = 1rem) */
+#t2:checked ~ .carrusel .pista { transform: translateX(calc(-1 * (var(--ancho) + 1rem))); }
+#t3:checked ~ .carrusel .pista { transform: translateX(calc(-2 * (var(--ancho) + 1rem))); }
+
+/* Tarjetas: los colores salen de variables que cambia la tarjeta activa */
+.tarjeta {
+  --t-bg: var(--color-surface);
+  --t-fg: var(--color-text);
+  --t-quote: var(--color-muted);
+  flex: 0 0 var(--ancho);
+  background-color: var(--t-bg);
+  color: var(--t-fg);
+  border-radius: var(--radius-card);
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.tarjeta blockquote {
+  color: var(--t-quote);
+  line-height: 1.8;
+}
+
+#t1:checked ~ .carrusel .tarjeta:nth-child(1),
+#t2:checked ~ .carrusel .tarjeta:nth-child(2),
+#t3:checked ~ .carrusel .tarjeta:nth-child(3) {
+  --t-bg: var(--color-accent);
+  --t-fg: var(--color-on-accent);
+  --t-quote: var(--color-on-accent);
+}
+
+/* Foco visible para quien navega con teclado (flechas ← →) */
+.testimonials .btn-check:focus-visible ~ .encabezado .controles {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 6px;
+  border-radius: var(--radius-capsule);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pista,
+  .tarjeta { transition: none; }
+}
+
+/* ------ Footer -------*/
+.site-footer {
+  background-color: var(--color-footer);
+  color: var(--color-text);
+  font-size: 0.8125rem;
+}
+
+.site-footer .nav {
+  --bs-nav-link-padding-x: 0;
+  --bs-nav-link-padding-y: 0.25rem;
+  --bs-nav-link-font-size: 0.8125rem;
+  --bs-nav-link-color: var(--color-text);
+  --bs-nav-link-hover-color: var(--color-accent);
+}
+
+/* Componentes reutilizables */
+/* Form */
+.form-capsula {
+  max-width: 28rem;
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-capsule);
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.form-capsula:focus-within {
+  box-shadow: 0 0 0 0.2rem rgba(214, 249, 138, 0.25);
+}
+
+.form-capsula:has(input:user-invalid) {
+  border-color: var(--color-error);
+}
+
+.form-capsula .form-control
+{
+  margin-block: var(--space-sm);
+}
+
+.form-capsula .form-control,
+.form-capsula .form-control:focus {
+  padding-left: 1.25rem;
+  font-size: 0.875rem;
+  color: var(--color-text);
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+.form-capsula .form-control::placeholder {
+  color: var(--color-muted);
+}
+
+.form-capsula .btn {
+  padding-inline: 1.5rem;
+}
+
+/* Seccion */
+.seccion {
+  padding-block: clamp(4rem, 8vw, 7rem);
+}
+
+/* Texto seccion */
+.texto-seccion {
+  font-size: 0.9375rem;
+  line-height: 1.9;
+}
+
+/* Etiqueta */
+.etiqueta {
+  --bs-badge-color: var(--color-accent);
+  --bs-badge-padding-x: 0.9em;
+  --bs-badge-padding-y: 0.5em;
+  --bs-badge-font-weight: 400;
+  background-color: var(--color-surface);
+}
+/* Botón accento */
+.btn-accent {
+  --bs-btn-color: var(--color-on-accent);
+  --bs-btn-bg: var(--color-accent);
+  --bs-btn-border-color: var(--color-accent);
+  --bs-btn-hover-color: var(--color-on-accent);
+  --bs-btn-hover-bg: #e6fcae;
+  --bs-btn-hover-border-color: #e6fcae;
+  --bs-btn-active-color: var(--color-on-accent);
+  --bs-btn-active-bg: #c4e978;
+  --bs-btn-active-border-color: #c4e978;
+  --bs-btn-focus-shadow-rgb: 214, 249, 138;
+  --bs-btn-border-radius: var(--radius-capsule);
+  --bs-btn-font-weight: 600;
+}
+
+/* Iconos carrusel */
+.icono {
+  display: inline-block;
+  width: 1.25rem;
+  height: 1.25rem;
+  background-color: currentColor;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+}
+
+.icono-flecha-izq {
+  -webkit-mask-image: url("../assets/icons/arrow-left.svg");
+  mask-image: url("../assets/icons/arrow-left.svg");
+}
+
+.icono-flecha-der {
+  -webkit-mask-image: url("../assets/icons/arrow-right.svg");
+  mask-image: url("../assets/icons/arrow-right.svg");
 }
