@@ -2,7 +2,9 @@
   /* Fondo general */
   --color-bg: #0d121c;
   /* Tarjetas de testimonios */
-  --color-surface: #1c2333 /* Pie de página */ --color-footer: #1e293b;
+  --color-surface: #1c2333; 
+  /* Pie de página */ 
+  --color-footer: #1e293b;
   /* Botones, íconos, etiquetas, título destacado */
   --color-accent: #d6f98a;
   /* Títulos y texto principal */
