@@ -252,8 +252,8 @@ body {
   outline-offset: 4px;
   border-radius: 0.25rem;
 }
+
 /* ------ Testimonios -------*/
-/* ---------- Testimonios ---------- */
 .testimonials {
   overflow-x: clip; /* evita scroll horizontal por el carrusel a sangre */
 }
@@ -372,6 +372,7 @@ body {
 
 .form-capsula .form-control
 {
+  min-width: 0;
   margin-block: var(--space-sm);
 }
 
@@ -391,6 +392,8 @@ body {
 
 .form-capsula .btn {
   padding-inline: 1.5rem;
+  flex-shrink: 0;
+  white-space: nowrap;
 }
 
 /* Seccion */
